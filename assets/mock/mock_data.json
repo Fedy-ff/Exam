@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "name": "Fresh Apples",
+      "price": "3.50 / kg",
+      "description": "Crisp and juicy fresh apples from the local farm.",
+      "image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "name": "Organic Bananas",
+      "price": "2.00 / bunch",
+      "description": "Sweet and ripe organic bananas, perfect for snacks.",
+      "image": "https://avatars.mds.yandex.net/i?id=19583c2abeff884834ecc8c430807647e76066de-4324055-images-thumbs&n=13"
+    },
+    {
+      "name": "Whole Milk",
+      "price": "1.20 / liter",
+      "description": "Fresh whole milk with natural creaminess.",
+      "image": "https://inews.co.uk/wp-content/uploads/2022/08/SEI_119525272-e1660562886261.jpg?w=1200&h=675&crop=1"
+    },
+    {
+      "name": "Granola Cereal",
+      "price": "4.50 / pack",
+      "description": "Crunchy granola cereal with nuts and dried fruits.",
+      "image": "https://c8.alamy.com/comp/R6M923/the-granola-breakfast-cereals-R6M923.jpg"
+    },
+    {
+      "name": "Orange Juice",
+      "price": "3.00 / bottle",
+      "description": "Freshly squeezed orange juice with no added sugar.",
+      "image": "https://avatars.mds.yandex.net/i?id=0362fd942cbf9cd594917cbee2cf7556ea73495d-5491038-images-thumbs&n=13"
+    },
+    {
+      "name": "Coca Cola",
+      "price": "6.00 / slice",
+      "description": "Coca-Cola is a classic carbonated soft drink with a refreshing taste loved by millions worldwide.",
+      "image": "https://avatars.mds.yandex.net/i?id=0ff2216c7a5d1209f5859c640764a2514d562873-4749053-images-thumbs&n=13"
+    }
+  ]
+}
